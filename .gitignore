@@ -1,0 +1,15 @@
+# macOS / OS junk
+.DS_Store
+._*
+Thumbs.db
+
+# Editor / tooling
+*.log
+.idea/
+.vscode/
+
+# Local settings and environment
+.env
+.env.*
+node_modules/
+.claude/settings.local.json
