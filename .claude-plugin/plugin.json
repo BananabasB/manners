@@ -1,0 +1,22 @@
+{
+  "name": "manners",
+  "displayName": "Manners",
+  "version": "2.1.0",
+  "description": "Baseline working conventions for every agent session: permission gates for simulators and devices, a routing table for UI work (impeccable, Apple HIG, modern web guidance, Emil Kowalski's skills), progress tracking, safety, verification and communication habits. Bundles a setup skill and Liquid Glass icon bundle authoring.",
+  "author": {
+    "name": "manners contributors"
+  },
+  "homepage": "https://github.com/BananabasB/manners",
+  "repository": "https://github.com/BananabasB/manners",
+  "license": "MIT",
+  "keywords": [
+    "manners",
+    "skills",
+    "conventions",
+    "ui",
+    "design-engineering",
+    "apple-hig",
+    "web",
+    "icon-composer"
+  ]
+}

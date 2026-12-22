@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh",
+            "args": [],
+            "timeout": 5,
+            "statusMessage": "Loading manners"
+          }
+        ]
+      }
+    ]
+  }
+}

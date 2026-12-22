@@ -1,0 +1,22 @@
+{
+  "name": "manners",
+  "description": "Baseline working conventions for every agent session, with a setup skill and Liquid Glass icon bundle authoring.",
+  "owner": {
+    "name": "manners contributors"
+  },
+  "plugins": [
+    {
+      "name": "manners",
+      "source": "./",
+      "description": "Baseline working conventions for every agent session: permission gates, a routing table for UI work, progress tracking, safety, verification and communication habits. Includes manners-setup for onboarding and preferences, and icon-bundle-authoring for Liquid Glass .icon bundles.",
+      "category": "productivity",
+      "tags": [
+        "manners",
+        "conventions",
+        "ui",
+        "apple-hig",
+        "icon-composer"
+      ]
+    }
+  ]
+}
